@@ -43,15 +43,11 @@ spotlight-app
  └─ README.md
 
 🖼️ Images Used
-
 You must add two images:
-
 normal.jpg
-
 A dark Stranger Things background
 
 vecna.jpg
-
 Vecna face image (HD recommended)
 
 📍 Place them inside:
