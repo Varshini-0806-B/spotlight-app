@@ -1,0 +1,52 @@
+.vecna-hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  color: white;
+}
+
+/* Vecna Reveal Layer */
+.vecna-mask {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  pointer-events: none;
+
+  /* MASK EFFECT */
+  mask-image: radial-gradient(
+  circle 250px at var(--x) var(--y),
+  rgba(0, 0, 0, 1) 0%,
+  rgba(0, 0, 0, 0) 75%
+);
+
+-webkit-mask-image: radial-gradient(
+  circle 250px at var(--x) var(--y),
+  rgba(0, 0, 0, 1) 0%,
+  rgba(0, 0, 0, 0) 75%
+);
+
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Text */
+.content {
+  position: absolute;
+  left: 80px;
+  bottom: 100px;
+  z-index: 2;
+}
+
+.content h1 {
+  font-size: 4rem;
+  letter-spacing: 4px;
+}
+
+.content p {
+  margin-top: 10px;
+  opacity: 0.85;
+}
